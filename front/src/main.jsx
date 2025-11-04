@@ -1,12 +1,13 @@
 import React from 'react';
-import ReactDOM from 'react-dom/client';
-import App from './App.jsx';
-import 'react-toastify/dist/ReactToastify.css';
+import { createRoot } from 'react-dom/client';
+import App from './App';
 import './index.css';
-import { ToastContainer } from 'react-toastify';
-ReactDOM.createRoot(document.getElementById('root')).render(
-  <>
-    <App />
-    <ToastContainer position='top-center' />
-  </>
+import { BrowserRouter } from 'react-router-dom';
+
+/* createRoot(document.getElementById('root')).render(<App />); */
+
+createRoot(document.getElementById('root')).render(
+    <BrowserRouter>
+      <App />
+    </BrowserRouter>
 );
